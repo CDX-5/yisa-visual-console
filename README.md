@@ -6,7 +6,7 @@
 - **适用**：The Binding of Isaac: Repentance（Steam 版）
 - **语言**：界面中文 + 拼音搜索；道具名支持中文 / 拼音 / 英文检索
 
-> 说明：本项目无附带 LICENSE 文件，当前按“保留所有权利”处理。如需公开发布到创意工坊 / 分发，请先补一个许可证。
+> 许可：作者原创代码按 MIT 许可（见 `LICENSE`）；游戏内数据归游戏权利人所有，第三方数据来源见 `NOTICE.md` 的来源声明。
 
 ---
 
@@ -105,3 +105,12 @@ yisamod/
 
 - 版本号记录于 `metadata.xml` 的 `<version>`；遵循「修复 bug 升补丁号、新功能升次版本、破坏性改动升主版本」。
 - 提交信息前缀约定：`fix:` / `feat:` / `refactor:` / `data:` / `docs:` / `qa:`。
+
+---
+
+## 许可与来源
+
+- **作者原创代码**（`main.lua`、`metadata.xml`、本项目整理的拼音 / 道具数据）按 **MIT** 许可，见 `LICENSE`。
+- **游戏内容**（《以撒的结合》的道具 / 饰品 / 卡牌名称、ID 等）版权归游戏权利人所有，本 Mod 仅为功能调用而引用，属**非官方粉丝 Mod**。
+- **第三方数据来源**：构建数据表时参考了 moddingofisaac.com 的枚举、IsaacScript 的 subtype 参考；详见 `NOTICE.md`。
+
