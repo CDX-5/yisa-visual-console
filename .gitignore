@@ -1,0 +1,19 @@
+# ===== yisamod .gitignore =====
+# 临时/生成物不入库；main.lua / metadata.xml / resources/ / docs/ / qa/ 全部入库
+
+# 大体积临时数据转储（fandom wiki 抓取产物，仅开发用）
+temp_items.js
+
+# 抓取过程产生的原始文本（可重新生成；保留 _extract*.ps1 脚本本身）
+docs/_items_all.txt
+docs/_items_full.txt
+docs/_items_extracted.txt
+
+# 编辑器/系统
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# 日志与本地状态
+*.log

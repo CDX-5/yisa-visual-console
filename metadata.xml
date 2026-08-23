@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+    <name>Yisa Visual Console</name>
+    <directory>yisamod</directory>
+    <id>999999999</id>
+    <description>Visual item/console wrapper - spawn items/trinkets/cards + console commands</description>
+    <version>1.1.27</version>
+    <visibility>Public</visibility>
+</metadata>
